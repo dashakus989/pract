@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Фоновые задачи в Android"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Часть 1: Таймер с Handler -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Таймер (Handler)"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+        android:id="@+id/timer_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="0 секунд"
+        android:textSize="32sp"
+        android:textAlignment="center"
+        android:padding="16dp"
+        android:layout_marginTop="8dp"/>
+
+    <Button
+        android:id="@+id/start_timer_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Запустить таймер" />
+
+    <Button
+        android:id="@+id/stop_timer_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Остановить таймер"
+        android:enabled="false" />
+
+    <!-- Разделитель -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@android:color/darker_gray"
+        android:layout_marginVertical="24dp"/>
+
+    <!-- Часть 2: Фоновая загрузка с AsyncTask -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Фоновая загрузка (AsyncTask)"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <ProgressBar
+        android:id="@+id/progress_bar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+        android:id="@+id/progress_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Прогресс: 0%"
+        android:textAlignment="center"
+        android:padding="8dp"/>
+
+    <Button
+        android:id="@+id/start_loading_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Загрузить данные" />
+
+    <TextView
+        android:id="@+id/result_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textAlignment="center"
+        android:padding="8dp"/>
+
+    <!-- Разделитель -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@android:color/darker_gray"
+        android:layout_marginVertical="24dp"/>
+
+    <!-- Часть 3: Три параллельные задачи -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Три параллельные задачи"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- Задача 1 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Задача 1"
+        android:layout_marginTop="12dp"/>
+
+    <ProgressBar
+        android:id="@+id/progress_bar_1"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/progress_text_1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Прогресс: 0%"
+        android:textSize="12sp"/>
+
+    <!-- Задача 2 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Задача 2"
+        android:layout_marginTop="8dp"/>
+
+    <ProgressBar
+        android:id="@+id/progress_bar_2"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/progress_text_2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Прогресс: 0%"
+        android:textSize="12sp"/>
+
+    <!-- Задача 3 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Задача 3"
+        android:layout_marginTop="8dp"/>
+
+    <ProgressBar
+        android:id="@+id/progress_bar_3"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/progress_text_3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Прогресс: 0%"
+        android:textSize="12sp"/>
+
+    <Button
+        android:id="@+id/start_parallel_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Запустить 3 задачи одновременно"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:id="@+id/parallel_result"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textAlignment="center"
+        android:padding="8dp"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>
